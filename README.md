@@ -1,10 +1,10 @@
-﻿# AveFold Personal Profile Card
+# AveFold Personal Profile Card
 
 A responsive, single-page personal profile card built with HTML, CSS, and vanilla JavaScript.
 
 ## Preview
 
-![Personal profile card screenshot](assets/profile-card-screenshot.png)
+![Personal profile card screenshot](assets/profile-card-current.png)
 
 ## Features
 
